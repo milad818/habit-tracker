@@ -1,10 +1,9 @@
-import { AuthProvider, useAuth } from "@/lib/auth-context";
-import { Stack, useRouter, useSegments } from "expo-router";
-import { useEffect } from "react";
-import { PaperProvider } from "react-native-paper";
-import { SafeAreaProvider } from "react-native-safe-area-context";
-import { GestureHandlerRootView } from "react-native-gesture-handler"
-
+import { AuthProvider, useAuth } from '@/lib/auth-context';
+import { Stack, useRouter, useSegments } from 'expo-router';
+import { useEffect } from 'react';
+import { PaperProvider } from 'react-native-paper';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
 function RouteGuard({ children }: { children: React.ReactNode }) {
   const router = useRouter();
@@ -12,17 +11,15 @@ function RouteGuard({ children }: { children: React.ReactNode }) {
   const segments = useSegments();
 
   useEffect(() => {
-
-    const isInAuthGroup = segments[0] === "auth";
+    const isInAuthGroup = segments[0] === 'auth';
 
     if (!user && !isInAuthGroup && !isLoadingUser) {
       // Triggers navigation to AuthScreen
       // If AuthScreen is defined in app/auth.tsx, it is likely being resolved automatically by Expo Router based on the file structure.
-      router.replace("/auth");
+      router.replace('/auth');
     } else if (user && isInAuthGroup && !isLoadingUser) {
-      router.replace("/");
+      router.replace('/');
     }
-
   }, [user, segments]);
 
   return <>{children}</>;
@@ -30,7 +27,7 @@ function RouteGuard({ children }: { children: React.ReactNode }) {
 
 export default function RootLayout() {
   return (
-    <GestureHandlerRootView style={{flex: 1}}>
+    <GestureHandlerRootView style={{ flex: 1 }}>
       <AuthProvider>
         <PaperProvider>
           <SafeAreaProvider>

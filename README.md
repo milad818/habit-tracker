@@ -51,7 +51,6 @@ Follow these steps to set up and run the project locally:
    ```
 
 2. Choose one of the following options to open the app:
-
    - Use a development build.
    - Open it in an Android emulator or iOS simulator.
    - Scan the QR code with the Expo Go app on your physical device.
@@ -63,5 +62,3 @@ If you want to reset the project to a blank state, run:
 ```bash
 npm run reset-project
 ```
-
-
