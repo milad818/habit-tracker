@@ -4,6 +4,7 @@ Habit Tracker is a React Native (Expo) app for building and maintaining habits. 
 
 ## Features
 
+- Sign up / Sign in via email.
 - Create, edit, and delete habits - deletion via swipe right.
 - Track daily completions - completion via swipe left.
 - View streaks and historical progress.
@@ -19,7 +20,7 @@ Habit Tracker is a React Native (Expo) app for building and maintaining habits. 
 
 ## Screenshots
 
-## 📱 App Screenshots
+## App Screenshots
 
 | Login                                | Add Habit                                | Today's Habits                               | Streaks                                |
 | ------------------------------------ | ---------------------------------------- | -------------------------------------------- | -------------------------------------- |
@@ -249,14 +250,6 @@ docker compose down
 - **Formatting:** Prettier with tabs, single quotes, 100-char width.
 - **Type Safety:** Strict TypeScript with path aliases (`@/*`).
 - **Git Hooks:** Pre-commit formatting via Husky + lint-staged.
-
-## Contributing
-
-1. Fork the repository.
-2. Create a feature branch: `git checkout -b feature/your-feature`.
-3. Make your changes with clear commit messages.
-4. Run `npm run validate` before committing.
-5. Push and open a Pull Request.
 
 ## License
 
