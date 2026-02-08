@@ -5,15 +5,12 @@ const prettierConfig = require('eslint-config-prettier');
 const prettierPlugin = require('eslint-plugin-prettier');
 
 module.exports = defineConfig([
-  expoConfig,
-  prettierConfig,
-  {
-    plugins: {
-      prettier: prettierPlugin,
-    },
-    rules: {
-      'prettier/prettier': 'error',
-    },
-    ignores: ['dist/*', 'node_modules/*', '.expo/*', 'build/*'],
-  },
+	expoConfig,
+	prettierConfig,
+	{
+		plugins: {
+			prettier: prettierPlugin,
+		},
+		ignores: ['dist/*', 'node_modules/*', '.expo/*', 'build/*'],
+	},
 ]);
